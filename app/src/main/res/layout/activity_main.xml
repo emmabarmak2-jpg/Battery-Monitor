@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="#F5F5F5">
+
+    <!-- כותרת האפליקציה -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Battery Monitor"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        android:textColor="#222222"
+        android:layout_marginBottom="40dp" />
+
+    <!-- הצגת אחוז הסוללה -->
+    <TextView
+        android:id="@+id/txtBatteryLevel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Battery Level: 0%"
+        android:textSize="22sp"
+        android:textColor="#333333"
+        android:layout_marginBottom="20dp" />
+
+    <!-- הצגת מצב הטעינה -->
+    <TextView
+        android:id="@+id/txtChargingStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Charging Status: Unknown"
+        android:textSize="22sp"
+        android:textColor="#333333"
+        android:layout_marginBottom="20dp" />
+
+    <!-- הצגת הודעות על שינויים במצב הסוללה -->
+    <TextView
+        android:id="@+id/txtBatteryMessage"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Battery status messages will appear here"
+        android:textSize="18sp"
+        android:textColor="#1565C0"
+        android:gravity="center"
+        android:layout_marginTop="20dp" />
+
+</LinearLayout>
